@@ -26,4 +26,9 @@ Each file starts with the initial prompt, it also shows how hard it is to get mo
 - --**format**/-F, either *SVG*, *RAWR* or *HTML*
 - --**animate**/-a scale(-direction) or move-direction or opacity(-direction)
 - --**output**/-o name of the file
-- --**duration**/-D time in seconds that the animimation takes
+- --**duration**/-D time in seconds that the aninimation takes
+
+  ## Examples
+- `python tiler33.py -w 1280 -H 720 -c 6 -f "#000000" -t "#ffffff" -d 10 -F rawr -a scale-east -D 4 -o transition720p`
+- `python tiler33.py -w 1920 -H 1080 -c 6 -f "#000000" -t "#ffffff" -d 10 -F rawr -a scale-east -D 4 -o transition1080p`
+- `python tiler33.py -c 4 -r 45 -f "#ffffff" -t "#000000" -d 10 -F rawr -a move-down -D 4 -o transition`
