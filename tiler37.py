@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """
-        why does this no accept scale-east?
+        why does this not accept scale-east?
         ( add anim_choices = generate_animation_choices() in main )
 
 """
